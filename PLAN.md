@@ -18,6 +18,8 @@ C17 or C23 (undecided)
 
 | cmd | desc | note |
 | --- | --- | --- |
+| `b` | buffer | |
+| `B` | list buffer | |
 | `U` | redo | |
 | `C` | context | |
 | `I` | interactive edit | |
@@ -88,3 +90,7 @@ C17 or C23 (undecided)
 - Silent mode: `-s` `-`
 - Prompt: `-p <string>`
 - Version: `--version`
+
+**Notes**
+
+1. 非 TTY 严格保持纯文本 POSIX 行为
