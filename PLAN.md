@@ -2,19 +2,26 @@
 
 **ed2**: modern line-oriented text editor
 
-C17 or C23 (undecided)
+C11, C17 or C23 (undecided)
+
+**MVP**
+
+1. `a` `i` `d` `p` `n` `r` `w` `q` `\n`
+2. basic line number addressing
+3. `ed2 <file>`
 
 **TO-DO**
 
-1.  纯内存动态行数组
-2.  多文件/多缓冲区
-3.  UTF-8 支持
-4.  多级 Undo/Redo
-5.  交互式单行编辑
-6.  命令历史
-7.  上下文查看 (grep -C)
-8.  自定义提示符 (缓冲区名/行号/未保存标记)
-9.  Tree-sitter 语法高亮 (分离/默认不加载)
+1.  pure in mem, dynamic array of lines
+2.  multiple byffers
+3.  UTF-8 support
+4.  multiple Undo/Redo
+5.  interactive single line edit
+6.  command history
+7.  context check (grep -C)
+8.  customizable prompt
+    (buffer name/line number/unsave mark)
+9.  Tree-sitter highlight
 
 | cmd | desc | note |
 | --- | --- | --- |
@@ -24,13 +31,7 @@ C17 or C23 (undecided)
 | `C` | context | |
 | `I` | interactive edit | |
 
-借用 FreeBSD ed 测试脚本 `tests/ed_test.sh`
-
-**MVP**
-
-1. `a` `i` `c` `d` `p` `n` `r` `w` `q` 
-2. `ed2 <file>`
-3. 基础行号寻址
+modified FreeBSD ed test script `tests/ed_test.sh`
 
 **Command Table**
 
@@ -82,7 +83,7 @@ C17 or C23 (undecided)
 | `Q` | force quit | |
 
 - Print suffix: `p` `l` `n`
-- Empty command: `+1p` or `<addr>p`
+- Empty command: `\n` will be `+1p` or `<addr>p`
 - Comment: `#` for test
 
 **CLI Flags**
@@ -93,4 +94,4 @@ C17 or C23 (undecided)
 
 **Notes**
 
-1. 非 TTY 严格保持纯文本 POSIX 行为
+1. If Non-TTY, keep POSIX behavior as default
