@@ -4,5 +4,7 @@ freebsd/
 opensolaris/
 v7/
 
+fuck/
+
 *.o
 ed2

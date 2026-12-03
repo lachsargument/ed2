@@ -2,7 +2,8 @@
 
 **ed2**: modern line-oriented text editor
 
-C11, C17 or C23 (undecided)
+- **Standards**: C11 (decided)
+- **Platforms**: Linux, BSD, Darwin
 
 **MVP**
 
@@ -13,7 +14,7 @@ C11, C17 or C23 (undecided)
 **TO-DO**
 
 1.  pure in mem, dynamic array of lines
-2.  multiple byffers
+2.  multiple buffers
 3.  UTF-8 support
 4.  multiple Undo/Redo
 5.  interactive single line edit
