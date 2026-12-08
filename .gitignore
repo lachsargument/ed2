@@ -1,4 +1,5 @@
 .DS_Store
+busybox/
 netbsd/
 freebsd/
 opensolaris/
