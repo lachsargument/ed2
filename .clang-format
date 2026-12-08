@@ -12,10 +12,10 @@
 AccessModifierOffset: -4
 AlignAfterOpenBracket: Align
 AlignConsecutiveAssignments: false
-# ed2: deviates from upstream so hand-aligned declarations and
-# macros are kept aligned instead of collapsed to one space.
+# ed2: keep hand-aligned declarations and macros
 AlignConsecutiveDeclarations: true
 AlignConsecutiveMacros: true
+# ed2: end of section
 AlignEscapedNewlines: Left
 AlignOperands: true
 AlignTrailingComments: false
